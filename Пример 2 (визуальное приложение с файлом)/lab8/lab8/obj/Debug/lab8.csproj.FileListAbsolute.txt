@@ -1,0 +1,58 @@
+C:\Users\Игорь\Desktop\lab8\lab8\bin\Debug\lab8.exe.config
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\bin\Debug\lab8.exe.config
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\bin\Debug\lab8.exe
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\bin\Debug\lab8.pdb
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.mainForm.resources
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.Properties.Resources.resources
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.csproj.GenerateResource.Cache
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.exe
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.pdb
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.sussefulDB.resources
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.addString.resources
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\bin\Debug\lab8.exe.config
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.exe
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.pdb
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\bin\Debug\lab8.exe
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\bin\Debug\lab8.pdb
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.csprojResolveAssemblyReference.cache
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.addString.resources
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.mainForm.resources
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.Properties.Resources.resources
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.sussefulDB.resources
+C:\Users\inact1ve\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.csproj.GenerateResource.Cache
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.updateLine.resources
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.deleteLine.resources
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.typeCreditForm.resources
+C:\Users\Игорь\Desktop\Учеба\Программирование\lab8\lab8\lab8\obj\Debug\lab8.csprojResolveAssemblyReference.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\bin\Debug\lab8.exe.config
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\bin\Debug\lab8.exe
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\bin\Debug\lab8.pdb
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.csproj.AssemblyReference.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.csproj.SuggestedBindingRedirects.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.addString.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.deleteLine.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.mainForm.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.Properties.Resources.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.sussefulDB.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.typeCreditForm.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.updateLine.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.csproj.GenerateResource.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.csproj.CoreCompileInputs.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.exe
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 5\lab8\lab8\obj\Debug\lab8.pdb
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\bin\Debug\lab8.exe.config
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\bin\Debug\lab8.exe
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\bin\Debug\lab8.pdb
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.csproj.AssemblyReference.cache
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.exe.config
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.addString.resources
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.deleteLine.resources
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.mainForm.resources
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.Properties.Resources.resources
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.sussefulDB.resources
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.typeCreditForm.resources
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.updateLine.resources
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.csproj.GenerateResource.cache
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.csproj.CoreCompileInputs.cache
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.exe
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 2 (визуальное приложение с файлом)\lab8\lab8\obj\Debug\lab8.pdb
