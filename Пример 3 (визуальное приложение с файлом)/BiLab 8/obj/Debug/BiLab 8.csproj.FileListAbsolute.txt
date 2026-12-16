@@ -1,0 +1,68 @@
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\bin\Debug\BiLab 8.exe.config
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\bin\Debug\BiLab 8.exe
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\bin\Debug\BiLab 8.pdb
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab_8.AddClientDialog.resources
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab_8.AddCreditDialog.resources
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab_8.MainMenu.resources
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab_8.Properties.Resources.resources
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab 8.csproj.GenerateResource.cache
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab 8.exe
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab 8.pdb
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab 8.csprojAssemblyReference.cache
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\bin\Debug\ja\BiLab 8.resources.dll
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab_8.Report1.resources
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\BiLab_8.Report1.ja.resources
+D:\users\SPepelyaev\source\repos\Lab 8\BiLab 8\obj\Debug\ja\BiLab 8.resources.dll
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.csprojAssemblyReference.cache
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.AddClientDialog.resources
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.AddCreditDialog.resources
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.MainMenu.resources
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.Properties.Resources.resources
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.Report1.resources
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.Report1.ja.resources
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.csproj.GenerateResource.cache
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.exe
+c:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.pdb
+C:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\bin\Debug\BiLab 8.exe.config
+C:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\bin\Debug\BiLab 8.exe
+C:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\bin\Debug\BiLab 8.pdb
+C:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\bin\Debug\ja\BiLab 8.resources.dll
+C:\Users\Margo\source\repos\BiLab_8_20\BiLab 8\obj\Debug\ja\BiLab 8.resources.dll
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\bin\Debug\BiLab 8.exe.config
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\bin\Debug\BiLab 8.exe
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\bin\Debug\BiLab 8.pdb
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\bin\Debug\ja\BiLab 8.resources.dll
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.csproj.AssemblyReference.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.csproj.SuggestedBindingRedirects.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.AddClientDialog.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.AddCreditDialog.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.MainMenu.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.Properties.Resources.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.Report1.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab_8.Report1.ja.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.csproj.GenerateResource.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.csproj.CoreCompileInputs.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\ja\BiLab 8.resources.dll
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.exe
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\BiLab_8_20\BiLab 8\obj\Debug\BiLab 8.pdb
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\bin\Debug\BiLab 8.exe.config
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\bin\Debug\BiLab 8.exe
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\bin\Debug\BiLab 8.pdb
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\bin\Debug\ja\BiLab 8.resources.dll
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab 8.csproj.AssemblyReference.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab 8.csproj.SuggestedBindingRedirects.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab_8.AddClientDialog.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab_8.AddCreditDialog.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab_8.MainMenu.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab_8.Properties.Resources.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab_8.Report1.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab_8.Report1.ja.resources
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab 8.csproj.GenerateResource.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab 8.csproj.CoreCompileInputs.cache
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\ja\BiLab 8.resources.dll
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab 8.exe
+E:\PREPOD\Курс Программирование\Язык C#\Материалы C#\Пример C# Лаб_08 Windows-прил с бинарн. файлами (обраб структур, классов)\Отчет Работа 8 Вариант № 20\BiLab 8\obj\Debug\BiLab 8.pdb
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 3 (визуальное приложение с файлом)\BiLab 8\obj\Debug\BiLab 8.csproj.AssemblyReference.cache
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 3 (визуальное приложение с файлом)\BiLab 8\obj\Debug\BiLab 8.exe.config
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 3 (визуальное приложение с файлом)\BiLab 8\obj\Debug\BiLab 8.exe
+C:\Users\Юля\Desktop\учеба и работа\шарага\Ильин\Лабы\практика\Пример 3 (визуальное приложение с файлом)\BiLab 8\obj\Debug\BiLab 8.pdb
